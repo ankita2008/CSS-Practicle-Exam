@@ -1,0 +1,237 @@
+*{
+ padding: 0;
+ margin: 0;
+ box-sizing: border-box;
+}
+.main-navbar{
+    background-color: rgb(3, 3, 40);
+    height: 60px;
+    text-align: center;
+    padding-top: 20px; 
+}
+.nav-link{
+    text-decoration: none;
+    color: white;
+    padding-left: 30px;
+}
+.nav-link:hover{
+    color: rgb(165, 164, 164);
+}
+
+/* main section */
+
+.main-section{
+    background-image: url('/img/back.jpg');
+    background-repeat: no-repeat;
+    background-size: 100% 500px;
+    height: 500px;
+    width: 100%;
+}
+.section1-heading{
+    color: white;
+    font-size: 2em;
+    text-align: center;
+    padding-top: 200px;
+    /* line-height: 500px; */
+}
+.section1-heading2{
+    color: white;
+    font-size: 2em;
+    text-align: center;
+}
+
+/* section2 services */
+
+.section2-heanding{
+    letter-spacing: 1px;
+    text-align: center;
+    padding-top: 50px;
+    font-size: 2em;
+}
+.section2-prg{
+    letter-spacing: 1px;
+    padding-top: 10px;
+    text-align: center;
+    font-size: 1em;
+}
+.main-box{
+    padding-bottom: 100px;    
+}
+
+
+.box-line1{
+    display: flex;
+    margin-left: 300px;
+    column-gap: 20px;
+    margin-top: 20px;
+}
+.box{
+    height: 250px;
+    width: 300px;
+    border-radius: 20px;
+    background-color: whitesmoke;
+      transition: transform 0.3s ease;
+}
+.box:hover{
+    transform: translate(5px);
+}
+.box-icon{
+    padding-left: 120px;
+    padding-top: 20px;
+    font-size: 4em;
+}
+.box-heading1{
+    text-align: center;
+    letter-spacing: 1px;
+    padding-top: 20px;
+}
+.box-prg1{
+    text-align: center;
+    letter-spacing: 1px;
+    padding-top: 20px;
+}
+
+/* SECTION 3 PROTFOLIO */
+
+.prot-line1{
+    display: flex;
+    margin-top: 20px;
+    margin-left: 450px;
+}
+.unorderlist{
+    list-style: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+.unorderlist li{
+    padding-top: 20px;
+    padding-right: 30px;
+}
+.prt-box{
+    height: 300px;
+    width: 300px;
+     transition: transform 1.2s ease;
+}
+.prot-img{
+    display: flex;
+    gap: 20px;
+   
+}
+.prt-box:hover{
+    transform: scale(1.1);
+}
+.prot-img1{
+    background-image: url('/img/birds.jpg');
+    background-repeat: no-repeat;
+    background-size: 300px 300px;
+}
+
+.prot-img2{
+     background-image: url('/img/birds.jpg');
+    background-repeat: no-repeat;
+    background-size: 300px 300px;
+    margin-left: 570px;
+    margin-top: 40px;
+    display: flex;
+    gap: 20px;
+}
+
+/* SECTION 4 BLOG */
+
+.flw-main{
+    padding-bottom: 50px;
+}
+.flw-box{
+  margin-top: 20px;
+  height: 350px;
+  width: 350px;
+  border: 3px solid whitesmoke;
+  border-radius: 10px;
+}
+.flw-img{
+  margin: 10px;
+  height: 200px;
+  width: 325px;
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-size: 325px 200px;
+   transition: transform 1.2s ease;
+}
+.flw-img:hover{
+ transform: scale(0.9);
+}
+.flw-boxline1{
+  display: flex;
+  column-gap: 20px;
+  justify-content: center;
+  /* padding-bottom: 50px; */
+  margin-bottom: 50px;
+}
+.branch-heading1{
+  padding-top: 20px;
+  color: #343F52;
+  text-align: center;
+  font-weight: bold;
+  font-size: 2em;
+}
+.img1{
+background-image: url('/img/flower.jpg');
+}
+
+.img2{
+  background-image: url('/img/flower.jpg');
+}
+.img3{
+  background-image: url('/img/flower.jpg');
+}
+.blog-link{
+    padding-top: 15px;
+    font-size: 18px;
+    padding-left: 230px;
+    color: purple;
+    text-decoration: none;
+}
+
+/* SECTION 5 FOOTER */
+
+.footer-main{
+    margin-top: 100px;
+    padding-top: 50px;
+    display: flex;
+    justify-content: space-around;
+    padding-bottom: 50px;
+}
+
+.footer-box{
+    background-color: #f0f8ff;
+    
+}
+.footer-list1{
+    color: rgb(143, 141, 141);
+    font-size: 30px;
+    font-weight: 500;
+}
+.footer-list2{
+    color: black;
+    font-size: 18px;
+    font-weight: 500;
+}
+.footer-list2:hover{
+    color: #6699cc;
+}
+.footer-part1{
+    display: flex;    
+}
+.footer-part2{
+    display: flex;
+}
+.footer-part3{
+    display: flex;
+}
+
+.fa-icon{
+    font-size: 34px;
+    top: 10px;
+    right: 5px;
+    position: relative;
+}
